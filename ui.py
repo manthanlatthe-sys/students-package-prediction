@@ -47,12 +47,4 @@ input_df = pd.DataFrame([{
 if st.button("Predict Package"):
     prediction = model.predict(input_df)[0]
     st.success(f"Predicted Package: **{prediction:.2f} LPA**")
-    st.caption("This model was trained on synthetic data with R² ≈ 0.68 — treat this as an estimate, not a guarantee.")
-
-with st.expander("About this model"):
-    st.write(
-        "Linear Regression trained on a synthetic student-placement dataset (1,000 records). "
-        "Test R² ≈ 0.676 — roughly 68% of package variation is explained by these features; "
-        "the rest reflects real-world randomness the model can't capture."
-    )
     
